@@ -1,0 +1,406 @@
+    1  mkdir Linux_commands
+    2  cd Linux_commands
+    3  cat << 'EOF' > assignment01.sh
+    4  #!/bin/bash
+    5  mkdir Company
+    6  cd Company
+    7  mkdir HR
+    8  mkdir Engineering
+    9  mkdir Marketing
+   10  cd HR
+   11  mkdir Recruitment
+   12  mkdir Payroll
+   13  cd ..
+   14  cd Engineering
+   15  mkdir Development
+   16  mkdir Testing
+   17  cd ..
+   18  cd Marketing
+   19  mkdir SocialMedia
+   20  mkdir Campaigns
+   21  cd ..
+   22  touch company_info.txt
+   23  ls -R
+   24  pwd
+   25  ls -la
+   26  cd ..
+   27  EOF
+   28  bash assignment01.sh
+   29  clear
+   30  cat << 'EOF' > assignment02.sh
+   31  #!/bin/bash
+   32  cd Company
+   33  touch employee1.txt
+   34  touch employee2.txt
+   35  touch employee3.txt
+   36  touch employee4.txt
+   37  touch employee5.txt
+   38  echo "Name: Mohammad, Dept: HR" > employee1.txt
+   39  echo "Name: Ahmad, Dept: HR" > employee2.txt
+   40  echo "Name: Ammar, Dept: Engineering" > employee3.txt
+   41  echo "Name: Oday, Dept: Marketing" > employee4.txt
+   42  echo "Name: Oday, Dept: Manager" > employee5.txt
+   43  cp employee1.txt HR/
+   44  cp employee2.txt HR/
+   45  mv employee3.txt Engineering/
+   46  mv employee4.txt Marketing/
+   47  mv employee5.txt manager.txt
+   48  rm HR/employee2.txt
+   49  cd ..
+   50  EOF
+   51  bash assignment02.sh
+   52  clear
+   53  cat << 'EOF' > assignment03.sh
+   54  #!/bin/bash
+   55  mkdir Reports
+   56  cd Reports
+   57  seq 1 15 > january.txt
+   58  seq 16 30 > february.txt
+   59  seq 31 45 > march.txt
+   60  cat january.txt
+   61  head -n 5 february.txt
+   62  tail -n 7 march.txt
+   63  wc january.txt
+   64  wc february.txt
+   65  wc march.txt
+   66  cat january.txt february.txt march.txt > quarterly_report.txt
+   67  cat quarterly_report.txt
+   68  cd ..
+   69  EOF
+   70  bash assignment03.sh
+   71  clear
+   72  cat << 'EOF' > assignment04.sh
+   73  #!/bin/bash
+   74  mkdir -p ProjectFiles/Backup ProjectFiles/Config ProjectFiles/Scripts
+   75  cd ProjectFiles
+   76  touch file1.txt file2.txt file3.log file4.log server.conf app.conf script1.sh script2.sh data.csv data2.csv notes.txt
+   77  touch Backup/file5.txt Backup/file6.log Backup/old.conf
+   78  touch Config/server.conf Config/new.conf Config/app2.conf
+   79  touch Scripts/test.sh Scripts/run.sh Scripts/helper.sh
+   80  find . -name "*.txt"
+   81  find . -name "server.conf"
+   82  find . -size +1k
+   83  grep "ERROR" *.log Backup/*.log > errors.txt
+   84  cat errors.txt
+   85  cd ..
+   86  EOF
+   87  cat << 'EOF' > assignment04.sh
+   88  #!/bin/bash
+   89  mkdir -p ProjectFiles/Backup ProjectFiles/Config ProjectFiles/Scripts
+   90  cd ProjectFiles
+   91  touch file1.txt file2.txt file3.log file4.log server.conf app.conf script1.sh script2.sh data.csv data2.csv notes.txt
+   92  touch Backup/file5.txt Backup/file6.log Backup/old.conf
+   93  touch Config/server.conf Config/new.conf Config/app2.conf
+   94  touch Scripts/test.sh Scripts/run.sh Scripts/helper.sh
+   95  find . -name "*.txt"
+   96  find . -name "server.conf"
+   97  find . -size +1k
+   98  grep "ERROR" *.log Backup/*.log > errors.txt
+   99  cat errors.txt
+  100  cd ..
+  101  EOF
+  102  cat << 'EOF' > assignment04.sh
+  103  #!/bin/bash
+  104  mkdir -p ProjectFiles/Backup ProjectFiles/Config ProjectFiles/Scripts
+  105  cd ProjectFiles
+  106  touch file1.txt file2.txt file3.log file4.log server.conf app.conf script1.sh script2.sh data.csv data2.csv notes.txt
+  107  touch Backup/file5.txt Backup/file6.log Backup/old.conf
+  108  touch Config/server.conf Config/new.conf Config/app2.conf
+  109  touch Scripts/test.sh Scripts/run.sh Scripts/helper.sh
+  110  find . -name "*.txt"
+  111  find . -name "server.conf"
+  112  find . -size +1k
+  113  grep "ERROR" *.log Backup/*.log > errors.txt
+  114  cat errors.txt
+  115  cd ..
+  116  EOF
+  117  [200~cat << 'EOF' > assignment04.sh
+  118  #!/bin/bash
+  119  mkdir -p ProjectFiles/Backup ProjectFiles/Config ProjectFiles/Scripts
+  120  cd ProjectFiles
+  121  touch file1.txt file2.txt file3.log file4.log server.conf app.conf script1.sh script2.sh data.csv data2.csv notes.txt
+  122  touch Backup/file5.txt Backup/file6.log Backup/old.conf
+  123  touch Config/server.conf Config/new.conf Config/app2.conf
+  124  touch Scripts/test.sh Scripts/run.sh Scripts/helper.sh
+  125  find . -name "*.txt"
+  126  find . -name "server.conf"
+  127  find . -size +1k
+  128  grep "ERROR" *.log Backup/*.log > errors.txt
+  129  cat errors.txt
+  130  cd ..
+  131  cat << 'EOF' > assignment04.sh
+  132  #!/bin/bash
+  133  mkdir -p ProjectFiles/Backup ProjectFiles/Config ProjectFiles/Scripts
+  134  cd ProjectFiles
+  135  touch file1.txt file2.txt file3.log file4.log server.conf app.conf script1.sh script2.sh data.csv data2.csv notes.txt
+  136  touch Backup/file5.txt Backup/file6.log Backup/old.conf
+  137  touch Config/server.conf Config/new.conf Config/app2.conf
+  138  touch Scripts/test.sh Scripts/run.sh Scripts/helper.sh
+  139  find . -name "*.txt"
+  140  find . -name "server.conf"
+  141  find . -size +1k
+  142  grep "ERROR" *.log Backup/*.log > errors.txt
+  143  cat errors.txt
+  144  cd ..
+  145  EOF
+  146  ddddcat << 'EOF' > assignment04.sh
+  147  #!/bin/bash
+  148  mkdir -p ProjectFiles/Backup ProjectFiles/Config ProjectFiles/Scripts
+  149  cd ProjectFiles
+  150  touch file1.txt file2.txt file3.log file4.log server.conf app.conf script1.sh script2.sh data.csv data2.csv notes.txt
+  151  touch Backup/file5.txt Backup/file6.log Backup/old.conf
+  152  touch Config/server.conf Config/new.conf Config/app2.conf
+  153  touch Scripts/test.sh Scripts/run.sh Scripts/helper.sh
+  154  find . -name "*.txt"
+  155  find . -name "server.conf"
+  156  find . -size +1k
+  157  grep "ERROR" *.log Backup/*.log > errors.txt
+  158  cat errors.txt
+  159  cd ..
+  160  EOF
+  161  cat << 'EOF' > assignment05.sh
+#!/bin/bash
+mkdir SecurityLab
+cd SecurityLab
+touch public.txt
+touch private.txt
+touch script.sh
+chmod 644 public.txt
+chmod 600 private.txt
+chmod 755 script.sh
+ls -l
+chmod u=rw,go= private.txt
+ls -l private.txt
+ln -s script.sh script_link
+ln public.txt public_backup
+ls -li
+cd ..
+EOF
+
+  162  bash assignment05.sh
+  163  clear
+  164  cat << 'EOF' > assignment06.sh
+#!/bin/bash
+mkdir PipelineLab
+cd PipelineLab
+seq 1 100 > numbers.txt
+grep '[02468]$' numbers.txt > even.txt
+grep '[13579]$' numbers.txt > odd.txt
+wc -l even.txt > summary.txt
+wc -l odd.txt >> summary.txt
+cat summary.txt
+ls nofile.txt 2> errors.log
+cat errors.log
+sort -nr numbers.txt | head -n 10
+cd ..
+EOF
+
+  165  bash assignment06.sh
+  166  clear
+  167  ls
+  168  clear
+  169  cat << 'EOF' > assignment07.sh
+#!/bin/bash
+mkdir -p DatabaseLab
+cd DatabaseLab
+cat << 'DATA' > employees.csv
+ID,Name,Department,Salary
+1,A,HR,5000
+2,B,Engineering,12000
+3,C,HR,6000
+4,D,Marketing,11000
+5,E,Engineering,15000
+6,F,Engineering,12000
+7,G,Engineering,13000
+8,H,Engineering,8000
+9,I,Engineering,2000
+10,J,Engineering,1000
+11,K,Marketing,5000
+12,L,Marketing,7000
+13,M,Marketing,10000
+14,N,HR,20000
+15,O,Marketing,4000
+16,P,HR,3000
+17,Q,HR,8000
+18,R,HR,4000
+19,S,Marketing,9000
+20,T,HR,10000
+DATA
+cut -d',' -f2 employees.csv > names.txt
+sort names.txt
+cut -d',' -f3 employees.csv | sort | uniq -c
+awk -F',' '$4 > 10000' employees.csv > high_salary.csv
+cat high_salary.csv
+cd ..
+EOF
+
+  170  bash assignment07.sh
+  171  clear
+  172  cat << 'EOF' > assignment08.sh
+#!/bin/bash
+mkdir ProcessLab
+cd ProcessLab
+echo "while true; do echo \"process1: \$(date)\"; sleep 5; done" > process1.sh
+echo "while true; do echo \"process2: \$(date)\"; sleep 5; done" > process2.sh
+echo "while true; do echo \"process3: \$(date)\"; sleep 5; done" > process3.sh
+chmod +x process1.sh
+chmod +x process2.sh
+chmod +x process3.sh
+./process1.sh &
+PID1=$!
+./process2.sh &
+PID2=$!
+./process3.sh &
+PID3=$!
+echo $PID1 > processes.txt
+echo $PID2 >> processes.txt
+echo $PID3 >> processes.txt
+ps -ef | grep process
+kill $PID2
+ps -ef | grep process
+kill $PID1
+kill $PID3
+ps -ef | grep process
+cd ..
+EOF
+
+  173  bash assignment08.sh
+  174  clear
+  175  cat << 'EOF' > assignment09.sh
+#!/bin/bash
+read -p "Enter project name: " proj_name
+read -p "Enter number of directories: " num_dirs
+if [ -z "$proj_name" ]; then
+    echo "Error: Project name cannot be empty"
+    exit 1
+fi
+if [ -d "$proj_name" ]; then
+    echo "Error: Directory already exists"
+    exit 1
+fi
+mkdir "$proj_name"
+cd "$proj_name"
+mkdir src
+mkdir tests
+mkdir docs
+mkdir config
+touch src/main.py
+touch tests/test_main.py
+touch docs/README.md
+touch config/settings.conf
+ls -R
+echo "Success: $proj_name created with $num_dirs directories"
+cd ..
+EOF
+
+  176  cat << 'EOF' > assignment09.sh
+#!/bin/bash
+read -p "Enter project name: " proj_name
+read -p "Enter number of directories: " num_dirs
+if [ -z "$proj_name" ]; then
+    echo "Error: Project name cannot be empty"
+    exit 1
+fi
+if [ -d "$proj_name" ]; then
+    echo "Error: Directory already exists"
+    exit 1
+fi
+mkdir "$proj_name"
+cd "$proj_name"
+mkdir src
+mkdir tests
+mkdir docs
+mkdir config
+touch src/main.py
+touch tests/test_main.py
+touch docs/README.md
+touch config/settings.conf
+ls -R
+echo "Success: $proj_name created with $num_dirs directories"
+cd ..
+EOF
+
+  177  bash assignment09.sh
+  178  clear
+  179  cat << 'EOF' > assignment10.sh
+#!/bin/bash
+read -p "Enter a file or directory path: " path
+if [ ! -e "$path" ]; then
+    echo "Path does not exist"
+    exit 1
+fi
+if [ -f "$path" ]; then
+    echo "It is a file"
+    echo "Filename:"
+    echo "$path" | rev | cut -d'/' -f1 | rev
+    echo "Extension:"
+    echo "$path" | cut -d'.' -f2
+    echo "Size:"
+    du -h "$path"
+    echo "Permissions:"
+    ls -l "$path"
+    echo "Number of lines:"
+    wc -l "$path"
+fi
+if [ -d "$path" ]; then
+    echo "It is a directory"
+    echo "Number of files and subdirectories:"
+    ls -A "$path" | wc -l
+fi
+if [ -r "$path" ]; then
+    echo "Readable: Yes"
+else
+    echo "Readable: No"
+fi
+if [ -w "$path" ]; then
+    echo "Writable: Yes"
+else
+    echo "Writable: No"
+fi
+if [ -x "$path" ]; then
+    echo "Executable: Yes"
+else
+    echo "Executable: No"
+fi
+EOF
+
+  180  bash assignment10.sh
+  181  clear
+  182  cat << 'EOF' > assignment11.sh
+#!/bin/bash
+mkdir -p Downloads
+touch Downloads/{file1.pdf,file2.jpg,file3.png,file4.txt,file5.mp3,file6.mp4,file7.zip,file8.sh,file9.xyz,file10.abc}
+touch Downloads/{file11.pdf,file12.jpg,file13.png,file14.txt,file15.mp3,file16.mp4,file17.zip,file18.sh,file19.xyz,file20.abc}
+
+mkdir -p Documents Images Audio Videos Archives Scripts Others
+
+report="organization_report.txt"
+echo "Organization Report" > "$report"
+echo "-------------------" >> "$report"
+
+for file in Downloads/*; do
+    if [ -f "$file" ]; then
+        ext="${file##*.}"
+        case "$ext" in
+            pdf|txt) dest="Documents" ;;
+            jpg|png) dest="Images" ;;
+            mp3)     dest="Audio" ;;
+            mp4)     dest="Videos" ;;
+            zip)     dest="Archives" ;;
+            sh)      dest="Scripts" ;;
+            *)       dest="Others" ;;
+        esac
+        mv "$file" "$dest/"
+    fi
+done
+
+for dir in Documents Images Audio Videos Archives Scripts Others; do
+    count=$(ls -1 "$dir" | wc -l)
+    echo "$dir: $count files moved." | tee -a "$report"
+done
+
+echo "Report saved in $report"
+EOF
+
+  183  bash assignment11.sh
+  184  history > command_history.txt
