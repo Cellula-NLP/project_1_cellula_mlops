@@ -5,8 +5,9 @@ stages:
       - src/data_preprocessing.py
       - data/raw/data.csv
     params:
-      - test_size
-      - random_seed
+      - config/params.yaml:
+        - test_size
+        - random_seed
     outs:
       - data/processed/train.csv
       - data/processed/test.csv
@@ -17,9 +18,10 @@ stages:
       - src/train.py
       - data/processed/train.csv
     params:
-      - random_seed
-      - model.n_estimators
-      - model.max_depth
+      - config/params.yaml:
+        - random_seed
+        - model.n_estimators
+        - model.max_depth
     outs:
       - models/model.pkl
 

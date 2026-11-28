@@ -1,6 +1,4 @@
 import pandas as pd
-import yaml
-import mlflow
 import joblib
 import json
 import os
@@ -14,25 +12,21 @@ def evaluate():
     y_test = test_df['price']
     model = joblib.load("models/model.pkl")
 
-    # Predict
+    # Predict and Calculate metrics
     preds = model.predict(X_test)
-
-    # Calculate metrics
-    mae = mean_absolute_error(y_test, preds)
-    mse = mean_squared_error(y_test, preds)
-    rmse = np.sqrt(mse)
-    r2 = r2_score(y_test, preds)
-
-    metrics = {"MAE": mae, "MSE": mse, "RMSE": rmse, "R2": r2}
+    metrics = {
+        "MAE": mean_absolute_error(y_test, preds),
+        "MSE": mean_squared_error(y_test, preds),
+        "RMSE": np.sqrt(mean_squared_error(y_test, preds)),
+        "R2": r2_score(y_test, preds)
+    }
 
     # Save metrics for DVC
     os.makedirs("reports", exist_ok=True)
     with open("reports/metrics.json", "w") as f:
         json.dump(metrics, f, indent=4)
 
-    # Log to MLflow (assuming this is part of the last active run)
-    mlflow.log_metrics(metrics)
-    print(f"Evaluation complete. Metrics: {metrics}")
+    print(f"Evaluation complete. Metrics saved to reports/metrics.json")
 
 if __name__ == "__main__":
     evaluate()

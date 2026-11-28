@@ -1,0 +1,24 @@
+artifact_path: /Users/mac/Cellula Projects/project_1_cellula_mlops/Reproducible_ml_project/mlruns/1/models/m-487442eaef63446e9893f18f156797d9/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.1
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.0
+model_id: m-487442eaef63446e9893f18f156797d9
+model_size_bytes: 13342277
+model_uuid: m-487442eaef63446e9893f18f156797d9
+prompts: null
+run_id: 301afb10a1224026a0e61444e6bdfc7e
+utc_time_created: '2026-11-28 15:28:56.221299'
