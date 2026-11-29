@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+*.pyc
+mlruns/
+.dvc/cache/
+data/processed/
+models/
+reports/
+.git/*
+venv/*
+mlruns/*
+__pycache__/*
+mlflow.db

@@ -20,10 +20,12 @@ stages:
     params:
       - config/params.yaml:
         - random_seed
+        - model_type
         - model.n_estimators
         - model.max_depth
     outs:
       - models/model.pkl
+      - reports/predictions_plot.png
 
   evaluate:
     cmd: python src/evaluate.py

@@ -4,3 +4,5 @@ scikit-learn
 mlflow
 dvc
 pyyaml
+matplotlib
+seaborn

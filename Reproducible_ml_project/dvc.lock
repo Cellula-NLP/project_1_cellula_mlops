@@ -33,18 +33,23 @@ stages:
       size: 197801
     - path: src/train.py
       hash: md5
-      md5: 708ecf8a7c819291926322ca4cc71fbf
-      size: 2123
+      md5: 1fa56f05075da6c7bf7b5a2ce6921dd8
+      size: 2936
     params:
       config/params.yaml:
         model.max_depth: 10
-        model.n_estimators: 200
+        model.n_estimators: 500
+        model_type: RandomForest
         random_seed: 42
     outs:
     - path: models/model.pkl
       hash: md5
-      md5: c5ca89a85a9ed72d53ea7ec5712faf68
-      size: 10391681
+      md5: 65d92f1974e8863fe74c63bc6d9f634a
+      size: 25994801
+    - path: reports/predictions_plot.png
+      hash: md5
+      md5: 251ec856cbd4ff96d4b9ae54df537668
+      size: 29423
   evaluate:
     cmd: python src/evaluate.py
     deps:
@@ -54,8 +59,8 @@ stages:
       size: 49533
     - path: models/model.pkl
       hash: md5
-      md5: c5ca89a85a9ed72d53ea7ec5712faf68
-      size: 10391681
+      md5: 65d92f1974e8863fe74c63bc6d9f634a
+      size: 25994801
     - path: src/evaluate.py
       hash: md5
       md5: 7569c6051a4e0a919d913c10b76dec0e
@@ -63,5 +68,5 @@ stages:
     outs:
     - path: reports/metrics.json
       hash: md5
-      md5: dfcaf485bfdc09f131d78d1e551a9982
+      md5: 931777f798328bef43f836fc04a8b0a9
       size: 126
