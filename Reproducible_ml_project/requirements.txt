@@ -6,3 +6,8 @@ dvc
 pyyaml
 matplotlib
 seaborn
+fastapi
+uvicorn
+joblib
+pytest
+httpx
